@@ -1,0 +1,5 @@
+.terraform
+*.tfstate
+*.tfstat.backup
+*.tfstate.*
+.vscode
